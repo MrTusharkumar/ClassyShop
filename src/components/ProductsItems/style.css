@@ -1,0 +1,8 @@
+.productsItems .actions button:hover svg{ 
+    color:#fff !important;
+
+}
+.productsItems .actions button svg{ 
+   pointer-events: none !important;
+
+}

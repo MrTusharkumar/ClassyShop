@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #ff5252 !important;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  width: 95%;
+  margin: auto;
+}
+
+body{
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  background: #f5f0f0;
+  color: rgba(0,0,0,0.9);
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar{
+  width: 8px !important;
+  height: 8px !important;
+
+}
+
+::-webkit-scrollbar-thumb{
+    background: #ff5252 !important;
+  }
+::-webkit-scrollbar-track-piece{
+    background: #fff !important;
+  }
+
+.sliderHome{
+    overflow: inherit !important;
+}
+
+.btn-org{
+  background: var(--primary) !important;
+  color: #fff !important;
+  font-weight: 500 !important;
+  font-size: 16px !important;
+}
+
+
+.montserrat {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+.bg-primary {
+  background: #ff5252 !important;
+}
+
+.link:hover {
+  color: #ff5252 !important;
+}
+
+.MuiBadge-badge{
+  background: #ff5252 !important;
+}
+
+nav ul button {
+  text-transform: capitalize !important;
+}
+
+nav ul Button:hover {
+  background-color: transparent;
+}
+
+ .swiper-button-prev::after, .swiper-button-next::after{
+  font-size: 22px !important;
+  color: #000;
+
+}
+.smlBtn .swiper-button-prev::after,.smlBtn .swiper-button-next::after{
+  font-size: 18px !important;
+  color: #000;
+
+}
+.smlBtn .swiper-button-prev,.smlBtn .swiper-button-next{
+  width: 30px !important;
+ height: 30px !important;
+ min-width: 30px !important;
+ top: 55% !important;
+
+}
+.swiper-button-prev, .swiper-button-next{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border-radius: 100%;
+  height: 45px;
+  width: 45px;
+  min-width: 45px;
+  box-shadow: 0 1px 3px #00001f, 0 1px 2px #0000003d !important;
+
+}
+.homeCatSlider .swiper-button-prev-prev::after, .homeCatSlider .swiper-button-prev-next::after{
+font-size: 16px !important;
+}
+
+.homeCatSlider .swiper-button-prev, .homeCatSlider .swiper-button-next{
+  width: 30px;
+  height: 30px;
+  min-width: 30px;
+}
+
+.homeCatSlider .item:hover img{
+  transform: scale(1.1);
+}
+
+.MuiTabs-indicator{
+  background-color: #ff5252 !important;
+}
+.MuiTab-textColorPrimary.Mui-selected{
+  color:#ff5252 !important;
+}
+
+.productsSlider .swiper-wrapper{
+  padding: 15px;
+  margin-left: -15px;
+  margin-right: -15px;
+}
+.css-vuhw6e-MuiButtonBase-root-MuiSwitchBase-root-MuiCheckbox-root.Mui-checked, .css-vuhw6e-MuiButtonBase-root-MuiSwitchBase-root-MuiCheckbox-root.MuiCheckbox-indeterminate
+ { 
+  color: var(--primary) !important
+ }
+
+ .MuiFormControlLabel-label{
+  font-size: 12px !important;
+  color: rgba(0,0,0,0.8) !important;
+ }
+
+.swiper-pagination-bullet-active
+ {
+   background: #ff5252 !important;
+ }
