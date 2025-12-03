@@ -2,6 +2,10 @@
 
 This is the frontend part of an E-Commerce application built using the MERN stack (MongoDB, Express, React, Node.js). The project is currently focused on the React frontend, with the backend presumably in a separate repository or directory.
 
+## Demo Preview
+
+https://mrtusharkumar.github.io/ClassyShop/
+
 ## Architecture Overview
 
 The application follows a component-based architecture using React, with routing handled by React Router DOM. It features a modern UI built with Material-UI and Tailwind CSS, along with interactive sliders powered by Swiper.
